@@ -1,2 +1,4 @@
-package org.example;public class Emaillcontainer {
+package org.example;
+
+public class Emaillcontainer {
 }
